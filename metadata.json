@@ -1,0 +1,8 @@
+{
+  "name": "Remix PARAGONIA : C1 La Espada Lunar",
+  "description": "Juego de rol narrativo de fantasía oscura estilo Life in Adventure con tiradas de dados D20, combate táctico, inventario y elecciones con impacto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
